@@ -917,7 +917,11 @@ export const content: ContentItem[] = [
   ] },
 ]
 
-export const articles = content.filter((item) => item.type === 'article')
-export const news = content.filter((item) => item.type === 'news')
+export const articles = content
+  .filter((item) => item.type === 'article')
+  .sort((a, b) => new Date(b.date).getTime() - new Date(a.date).getTime())
+export const news = content
+  .filter((item) => item.type === 'news')
+  .sort((a, b) => new Date(b.date).getTime() - new Date(a.date).getTime())
 export function getContent(slug: string) { return content.find((item) => item.slug === slug) }
 export function formatDate(date: string) { return new Intl.DateTimeFormat('en-KE', { month: 'short', day: 'numeric', year: 'numeric' }).format(new Date(date)) }
