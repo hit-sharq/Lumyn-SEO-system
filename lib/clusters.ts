@@ -66,6 +66,7 @@ export const CLUSTERS: Record<ClusterId, Cluster> = {
       'paybill-vs-till-number-kenya',
       'spot-fake-websites-mpesa-scams-kenya',
       'kenya-digital-economy-2027',
+      'payments-integrations-comparison-kenya',
     ],
   },
   'lumyn-case-studies': {
