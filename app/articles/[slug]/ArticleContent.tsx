@@ -82,11 +82,16 @@ function AuthorBio({ authorName }: { authorName: string }) {
           Twitter
         </a>
       )}
-      {author.linkedin && (
-        <a href={author.linkedin} target="_blank" rel="noopener" className="author-link">
-          LinkedIn
-        </a>
-      )}
+  {author.linkedin && (
+    <a href={author.linkedin} target="_blank" rel="noopener" className="author-link">
+      LinkedIn
+    </a>
+  )}
+  {author.website && (
+    <a href={author.website} target="_blank" rel="noopener" className="author-link">
+      Portfolio
+    </a>
+  )}
     </div>
   )
 }

@@ -8,7 +8,6 @@ export const metadata = {
 const sponsored = [
   { slug: 'crypto-law-kenya-business-guide', title: 'Crypto and Digital Currency Law in Kenya: What Businesses Need to Know in 2026', excerpt: 'Kenya has no dedicated crypto statute, yet businesses are already using digital assets. A practical guide to the legal landscape.', category: 'Legal & Compliance', date: '2026-10-26', image: '/images/articles/crypto-law-kenya-hero.svg' },
   { slug: 'business-banking-kenya-sme-2026', title: 'Business Banking for Kenyan SMEs: What Actually Matters in 2026', excerpt: 'A practical look at business accounts, M-Pesa integration, and borrowing for Kenyan small businesses.', category: 'Business & Finance', date: '2026-10-26', image: '/images/articles/business-banking-kenya-hero.svg' },
-  { slug: 'pakakumi-kenya-crash-game-platform', title: "Pakakumi: Kenya's Crash Game and Sports Betting Platform Explained", excerpt: 'How Pakakumi works - crash games, sports betting, M-Pesa deposits, and BCLB licensing.', category: 'Sponsored', date: '2026-10-26', image: '/images/articles/pakakumi-sponsored-hero.svg' },
 ]
 
 export default function AdvertisePage() {

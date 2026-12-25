@@ -40,7 +40,6 @@ export const CLUSTERS: Record<ClusterId, Cluster> = {
       'php-8-upgrade-guide-kenya-wordpress',
       'business-banking-kenya-sme-2026',
       'crypto-law-kenya-business-guide',
-      'pakakumi-kenya-crash-game-platform',
     ],
   },
   'seo-foundations': {
